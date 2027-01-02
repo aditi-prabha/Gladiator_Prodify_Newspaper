@@ -757,6 +757,12 @@ button.front-edition-item:hover {
   font-feature-settings: "lnum" 1, "tnum" 1;
 }
 
+.metric-previous {
+  margin: 6px 0;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
 .metric-label {
   font-size: 13px;
   margin-top: 6px;
